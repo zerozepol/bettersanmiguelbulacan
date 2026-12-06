@@ -25,7 +25,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 3,
@@ -39,7 +41,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 4,
@@ -53,7 +57,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 5,
@@ -67,7 +73,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 6,
@@ -81,7 +89,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 7,
@@ -95,7 +105,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 8,
@@ -109,7 +121,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 9,
@@ -123,7 +137,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 10,
@@ -137,7 +153,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 11,
@@ -151,7 +169,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 12,
@@ -165,7 +185,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 13,
@@ -180,7 +202,9 @@
     "note": "Barangay treasurer Blesilda P. Vivas; notice dated 17 September 2026. Malformed ang phone format sa source kaya hindi ginawang click-to-call. Public professional contact para sa bidding/procurement; hindi pa nakumpirmang general barangay hotline. Wala pang verified street address ng hall o general office hours.",
     "reviewed": "2026-11-09",
     "kind": "barangay",
-    "contactPurpose": "Procurement contact lamang"
+    "contactPurpose": "Procurement contact lamang",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 14,
@@ -194,7 +218,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 15,
@@ -208,7 +234,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 16,
@@ -222,7 +250,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 17,
@@ -236,7 +266,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 18,
@@ -250,7 +282,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 19,
@@ -264,7 +298,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 20,
@@ -278,7 +314,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 21,
@@ -292,7 +330,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 22,
@@ -306,7 +346,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 23,
@@ -320,7 +362,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 24,
@@ -334,7 +378,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 25,
@@ -348,7 +394,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 26,
@@ -362,7 +410,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 27,
@@ -376,7 +426,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 28,
@@ -390,7 +442,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 29,
@@ -404,7 +458,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 30,
@@ -418,7 +474,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 31,
@@ -433,7 +491,9 @@
     "note": "Barangay treasurer Leonila Baltazar Fajardo; historical notice dated 15 November 2024. Public professional contact para sa bidding/procurement; hindi pa nakumpirmang general barangay hotline. Wala pang verified street address ng hall o general office hours.",
     "reviewed": "2026-11-09",
     "kind": "barangay",
-    "contactPurpose": "Procurement contact lamang"
+    "contactPurpose": "Procurement contact lamang",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 32,
@@ -447,7 +507,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 33,
@@ -461,7 +523,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 34,
@@ -475,7 +539,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 35,
@@ -489,7 +555,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 36,
@@ -503,7 +571,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 37,
@@ -518,7 +588,9 @@
     "note": "Barangay treasurer Jomie Bernardino Rivera; PhilGEPS notice published 28 October 2026. Source lists Zone 4, Salangan as the contact address; hindi pa nakumpirmang eksaktong hall street address. Public professional contact para sa procurement, hindi general barangay hotline. General office hours hindi pa verified.",
     "reviewed": "2026-11-09",
     "kind": "barangay",
-    "contactPurpose": "Procurement contact lamang"
+    "contactPurpose": "Procurement contact lamang",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 38,
@@ -532,7 +604,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 39,
@@ -546,7 +620,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 40,
@@ -560,7 +636,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 41,
@@ -574,7 +652,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 42,
@@ -588,7 +668,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 43,
@@ -602,7 +684,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 44,
@@ -616,7 +700,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 45,
@@ -630,7 +716,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 46,
@@ -644,7 +732,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 47,
@@ -659,7 +749,9 @@
     "note": "BAC chairman Willie DC. Fangon; notice dated 21 May 2026. Public professional contact para sa bidding/procurement; hindi pa nakumpirmang general barangay hotline. Wala pang verified street address ng hall o general office hours.",
     "reviewed": "2026-11-09",
     "kind": "barangay",
-    "contactPurpose": "Procurement contact lamang"
+    "contactPurpose": "Procurement contact lamang",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 48,
@@ -673,7 +765,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 49,
@@ -687,7 +781,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "id": 50,
@@ -701,7 +797,9 @@
     "address": "",
     "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
     "reviewed": "2026-11-08",
-    "kind": "barangay"
+    "kind": "barangay",
+    "referralUrl": "?view=office&q=Mayor#portal",
+    "referralLabel": "Office of the Mayor — humingi ng barangay referral (hindi direktang barangay contact)"
   },
   {
     "lgu": "sm",

@@ -3701,5 +3701,118 @@
     "phone": "",
     "email": "",
     "address": ""
+  },
+  {
+    "id": 213,
+    "lgu": "sm",
+    "kind": "service",
+    "name": "Senior Citizen ID — San Miguel",
+    "category": "Gabay sa serbisyo",
+    "description": "Para sa San Miguel residents na 60 taong gulang pataas; checklist mula MSWDO Citizen’s Charter 2025 (1st Edition).",
+    "source": "https://drive.google.com/file/d/1cTraj-Q6oECxonrOwA5fPUrf5WfeNbb0/view",
+    "documentUrl": "https://drive.google.com/file/d/1cTraj-Q6oECxonrOwA5fPUrf5WfeNbb0/view",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Bago: birth certificate o marriage contract; dalawang 1×1 picture; cedula; accomplished OSCA application form; photocopy ng isang valid ID.",
+      "Renewal: present old senior ID; kung nawala, ipa-check ang OSCA database o ibigay ang bagong requirements.",
+      "Replacement ng nawalang ID: affidavit of loss mula PAO o notary public."
+    ],
+    "steps": [
+      "Mag-logbook at isumite ang requirements at application sa OSCA.",
+      "Pumunta sa Mayor’s Office para sa checking at printing.",
+      "Kunin ang senior ID at booklets ayon sa availability."
+    ],
+    "fee": "₱0 sa 2025 charter.",
+    "processingTime": "Bago: 25 minuto; lost-ID replacement: 22 minuto.",
+    "note": "PDF pp. 27–28. May ibang checklist ang hiwalay na undated OSCA PDF, kabilang ang picture size; ang 2025 MSWDO edition ang ginamit dito. Kumpirmahin sa OSCA. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
+  },
+  {
+    "id": 214,
+    "lgu": "sm",
+    "kind": "service",
+    "name": "PWD ID — registration, renewal at replacement",
+    "category": "Gabay sa serbisyo",
+    "description": "PDAO application para sa legitimate San Miguel residents na may disability, ayon sa MSWDO 2025 charter.",
+    "source": "https://drive.google.com/file/d/1cTraj-Q6oECxonrOwA5fPUrf5WfeNbb0/view",
+    "documentUrl": "https://drive.google.com/file/d/1cTraj-Q6oECxonrOwA5fPUrf5WfeNbb0/view",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Dalawang recent 1×1 ID photo at accomplished PDAO application form.",
+      "Adults: government ID at voter/residency evidence ayon sa checklist; kung hindi registered voter, barangay residential certificate. Minors: birth certificate at school ID kung applicable.",
+      "Non-apparent disability: functional assessment at certificate/updated medical certificate (6 buwan–1 taon sa charter) mula specialist o competent physician.",
+      "Apparent disability: certificate na may approving officer at whole-body picture.",
+      "Representative: notarized authorization letter. Lost ID: affidavit of loss."
+    ],
+    "steps": [
+      "Kunin at sagutan ang PDAO application form.",
+      "Isumite ang documents para sa initial assessment at verification.",
+      "Hintayin ang assessment; kung approved, kunin ang ID at purchase booklets. Kung pending, itanong ang kulang."
+    ],
+    "fee": "₱0 sa charter; hiwalay ang gastos sa prerequisite documents.",
+    "processingTime": "New/renewal: 20 minuto; lost-ID replacement: 10 minuto.",
+    "note": "PDF pp. 14–17. MSWDO Citizen’s Charter 2025 (1st Edition). Requirements depend on age, disability and representative status; read the full checklist. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
+  },
+  {
+    "id": 215,
+    "lgu": "sm",
+    "kind": "service",
+    "name": "Certified copy ng birth, marriage o death record — San Miguel",
+    "category": "Gabay sa serbisyo",
+    "description": "Para sa mga record na rehistrado sa San Miguel Local Civil Registry; hindi kapalit ng PSA certificate application.",
+    "source": "https://drive.google.com/file/d/1i5W4lrDPJidvFqX2mIKh7z6u_jdu1FRG/view",
+    "documentUrl": "https://drive.google.com/file/d/1i5W4lrDPJidvFqX2mIKh7z6u_jdu1FRG/view",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Sagutan ang verification form sa Local Civil Registry.",
+      "Walang kumpletong documentary checklist sa service table; itanong muna ang ID at authorization requirements kung representative.",
+      "Official receipt matapos ang assessment/payment."
+    ],
+    "steps": [
+      "Mag-request at ipa-search ang registered record sa database o registry book.",
+      "Kunin ang order of payment at magbayad sa Municipal Treasurer.",
+      "Ipakita ang official receipt at kunin ang certified copy kung available."
+    ],
+    "fee": "Table: ₱30 bawat certified true copy at ₱80 certification. Kumpirmahin kung alin o parehong charge ang naaangkop.",
+    "processingTime": "Search: 15 minuto o 30 minuto kung manual; payment: 5 minuto; release: 10 minuto. Walang consolidated total sa table.",
+    "note": "PDF pp. 19–20. Undated MCR charter. Walang ipinapalagay na guaranteed availability o PSA release time. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
+  },
+  {
+    "id": 216,
+    "lgu": "sm",
+    "kind": "service",
+    "name": "New business permit — San Miguel",
+    "category": "Gabay sa serbisyo",
+    "description": "BPLO application para sa bagong trading, services o manufacturing business.",
+    "source": "https://drive.google.com/file/d/11e9cK4jlOLwAeTnBxnDEaDyXgTiPL2e0/view",
+    "documentUrl": "https://drive.google.com/file/d/11e9cK4jlOLwAeTnBxnDEaDyXgTiPL2e0/view",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Unified Application Form — 1 original; original barangay business clearance para sa business location; cedula photocopy.",
+      "DTI/SEC/CDA registration ayon sa business type; BIR Form 2303 photocopy.",
+      "Occupancy permit, locational clearance, sanitary permit at ECC/CNC ayon sa charter.",
+      "Lease contract photocopy kung rented; PCAB license para sa contractors at DOT accreditation para sa resort na may accommodation, kung applicable.",
+      "Kung representative: authorization letter at ID copies ng owner at representative na may tatlong specimen signatures."
+    ],
+    "steps": [
+      "Isumite sa BPLO ang accomplished form at complete requirements para sa verification/assessment.",
+      "Sundin ang referral sa BFP para sa FSIC processing.",
+      "Kunin ang approval ng assessment at magbayad sa Treasurer, Window 6 ayon sa charter.",
+      "Bumalik sa BPLO, ipakita ang official receipt at kunin ang plate at permit kapag ready na."
+    ],
+    "fee": "Variable: local business tax, Mayor’s Permit at garbage fee, kasama ang regulatory/other fees. Hindi fixed total; tingnan ang fee table pp. 10–11.",
+    "processingTime": "1 oras at 8 minuto sa transaction table; may hiwalay na 3-day release notes at conditional PNPKI timing. Kumpirmahin ang aktuwal na release date.",
+    "note": "PDF pp. 8–11. Undated BPLO PDF; hindi ipinapalagay na kasalukuyan ang historical fees o online portal. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
   }
 ]
